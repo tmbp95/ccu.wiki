@@ -17,7 +17,9 @@ To list running docker containers you can use 'sudo docker ps' (this way, you ca
 
 Couchbase is http://172.31.32.253:5984/_utils/
 (use 1024/512/256 for memory settings)
+
 CouchDB is http://172.31.32.253:8091/
+
 MongoDB is http://172.31.32.253:27017/ 
 
 In your desktop menu, you can find Git-Cola and Atom
