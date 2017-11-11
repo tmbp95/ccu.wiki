@@ -24,7 +24,7 @@ MongoDB is http://172.31.32.253:27017/
 
 In your desktop menu, you can find Git-Cola and Atom
  - Git-Cola to work with git-repositories;
- - Atom is only a developer IDE that works with Javascript (you can add the packages that you want (ex. color-picker). You can use the tool that you want (try to keep git-repository clean) and even use the VM outside of virtualbox (using IPaddress: 172.31.32.253:«some-port» to connect virtualbox services)
+ - Atom is only a developer IDE that works with Javascript (you can add the packages that you want (ex. color-picker). You can use the tool that you want (try to keep git-repository clean) and even use the VM outside of virtualbox (using IPaddress: 172.31.32.253:\<some-port\> to connect virtualbox services)
 
 For now, it's all!
 Thanks.
