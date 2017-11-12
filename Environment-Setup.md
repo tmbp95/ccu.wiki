@@ -26,5 +26,25 @@ In your desktop menu, you can find Git-Cola and Atom
  - Git-Cola to work with git-repositories;
  - Atom is only a developer IDE that works with Javascript (you can add the packages that you want (ex. color-picker). You can use the tool that you want (try to keep git-repository clean) and even use the VM outside of virtualbox (using IPaddress: 172.31.32.253:\<some-port\> to connect virtualbox services)
 
+For introdution to Yeoman, you have http://yeoman.io/learning/index.html (with tutoriuals, resources, ets...)
+In lower part of resources page, you can see some videos that explain how it works, for example...
+
+**A 5 Minute Introduction To Yeoman**
+
+[![**A 5 Minute Introduction To Yeoman**](https://img.youtube.com/vi/zBt2g9ekiug/0.jpg)](https://youtu.be/zBt2g9ekiug)
+
+
+**YEOMAN TUTORIAL - Master Front-End Workflow with Yeoman, Grunt and Bower**
+
+[![**YEOMAN TUTORIAL - Master Front-End Workflow with Yeoman, Grunt and Bower**](https://img.youtube.com/vi/gKiaLSJW5xI/0.jpg)](https://youtu.be/gKiaLSJW5xI)
+
+**JS Rest API Intro** 
+
+Like a crash-course, you find almost everything that you should know in 2 min short videos from this playlist. This guy makes great videos and he is producing another list ("**MEAN stack with Angular4+**") of videos about this subject. 
+
+[![**JS Rest API Intro**](https://img.youtube.com/vi/bZ9pspZFOe8/0.jpg)](https://www.youtube.com/watch?v=bZ9pspZFOe8&list=PL8jcXf-CLpxpndi2RhEKp8284wNtONe7H
+) [![**MEAN STACK with Angular4 part 1 - What is MEANo**](https://img.youtube.com/vi/rHeVmS1iGqg/0.jpg)](https://www.youtube.com/watch?v=rHeVmS1iGqg&list=PL8jcXf-CLpxp5fbpvg7MZBeKiw4ebJZOn
+)
+
 For now, it's all!
 Thanks.
