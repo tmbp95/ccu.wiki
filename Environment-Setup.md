@@ -15,10 +15,10 @@ https://github.com/ericmdantas/generator-ng-fullstack/wiki/Getting-Started
 You need to use 'sudo' before all docker commands because permissions.
 To list running docker containers you can use 'sudo docker ps' (this way, you can check available ports to connect to each service)
 
-Couchbase is http://172.31.32.253:5984/_utils/
-(use 1024/512/256 for memory settings)
+Couchbase is http://172.31.32.253:8091/
 
-CouchDB is http://172.31.32.253:8091/
+CouchDB is http://172.31.32.253:5984/_utils/
+(use 1024/512/256 for memory settings)
 
 MongoDB is http://172.31.32.253:27017/ 
 
